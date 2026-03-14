@@ -3,23 +3,44 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 60;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B001 /* LocalAISightApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A001 /* LocalAISightApp.swift */; };
+		B002 /* Views/ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A002 /* Views/ContentView.swift */; };
+		B003 /* MainViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A003 /* MainViewModel.swift */; };
+		B004 /* Models/Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = A004 /* Models/Profile.swift */; };
+		B005 /* Services/ProfilesService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A005 /* Services/ProfilesService.swift */; };
+		B006 /* Services/ProfilesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A006 /* Services/ProfilesStore.swift */; };
+		B007 /* Services/OllamaClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A007 /* Services/OllamaClient.swift */; };
+		B008 /* Services/ScreenCaptureService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A008 /* Services/ScreenCaptureService.swift */; };
+		B009 /* Views/MarkdownView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A009 /* Views/MarkdownView.swift */; };
+		B010 /* Views/WindowPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A010 /* Views/WindowPickerView.swift */; };
+		B011 /* Views/ProfileEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A011 /* Views/ProfileEditorView.swift */; };
+		B012 /* Views/ProfilesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A012 /* Views/ProfilesView.swift */; };
+		B013 /* Views/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A013 /* Views/SettingsView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
-		40DE39D52F65954400CCA80C /* LocalAISight.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LocalAISight.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A001 /* LocalAISightApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalAISightApp.swift; sourceTree = "<group>"; };
+		A002 /* Views/ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ContentView.swift; sourceTree = "<group>"; };
+		A003 /* MainViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewModel.swift; sourceTree = "<group>"; };
+		A004 /* Models/Profile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/Profile.swift; sourceTree = "<group>"; };
+		A005 /* Services/ProfilesService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/ProfilesService.swift; sourceTree = "<group>"; };
+		A006 /* Services/ProfilesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/ProfilesStore.swift; sourceTree = "<group>"; };
+		A007 /* Services/OllamaClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/OllamaClient.swift; sourceTree = "<group>"; };
+		A008 /* Services/ScreenCaptureService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/ScreenCaptureService.swift; sourceTree = "<group>"; };
+		A009 /* Views/MarkdownView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/MarkdownView.swift; sourceTree = "<group>"; };
+		A010 /* Views/WindowPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/WindowPickerView.swift; sourceTree = "<group>"; };
+		A011 /* Views/ProfileEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ProfileEditorView.swift; sourceTree = "<group>"; };
+		A012 /* Views/ProfilesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ProfilesView.swift; sourceTree = "<group>"; };
+		A013 /* Views/SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/SettingsView.swift; sourceTree = "<group>"; };
+		PROD /* LocalAISight.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LocalAISight.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		40DE39D72F65954400CCA80C /* LocalAISight */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = LocalAISight;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
-
 /* Begin PBXFrameworksBuildPhase section */
-		40DE39D22F65954400CCA80C /* Frameworks */ = {
+		FRMW /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -29,103 +50,114 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		40DE39CC2F65954400CCA80C = {
+		PRODGRP /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				40DE39D72F65954400CCA80C /* LocalAISight */,
-				40DE39D62F65954400CCA80C /* Products */,
+				PROD /* LocalAISight.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		ROOT = {
+			isa = PBXGroup;
+			children = (
+				SRCGRP /* LocalAISight */,
+				PRODGRP /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		40DE39D62F65954400CCA80C /* Products */ = {
+		SRCGRP /* LocalAISight */ = {
 			isa = PBXGroup;
 			children = (
-				40DE39D52F65954400CCA80C /* LocalAISight.app */,
+				A001 /* LocalAISightApp.swift */,
+				A002 /* Views/ContentView.swift */,
+				A003 /* MainViewModel.swift */,
+				A004 /* Models/Profile.swift */,
+				A005 /* Services/ProfilesService.swift */,
+				A006 /* Services/ProfilesStore.swift */,
+				A007 /* Services/OllamaClient.swift */,
+				A008 /* Services/ScreenCaptureService.swift */,
+				A009 /* Views/MarkdownView.swift */,
+				A010 /* Views/WindowPickerView.swift */,
+				A011 /* Views/ProfileEditorView.swift */,
+				A012 /* Views/ProfilesView.swift */,
+				A013 /* Views/SettingsView.swift */,
 			);
-			name = Products;
+			path = LocalAISight;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		40DE39D42F65954400CCA80C /* LocalAISight */ = {
+		TGT /* LocalAISight */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 40DE39E02F65954500CCA80C /* Build configuration list for PBXNativeTarget "LocalAISight" */;
+			buildConfigurationList = CFGLIST /* Build configuration list for PBXNativeTarget "LocalAISight" */;
 			buildPhases = (
-				40DE39D12F65954400CCA80C /* Sources */,
-				40DE39D22F65954400CCA80C /* Frameworks */,
-				40DE39D32F65954400CCA80C /* Resources */,
+				SRCPHASE /* Sources */,
+				FRMW /* Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				40DE39D72F65954400CCA80C /* LocalAISight */,
-			);
 			name = LocalAISight;
-			packageProductDependencies = (
-			);
 			productName = LocalAISight;
-			productReference = 40DE39D52F65954400CCA80C /* LocalAISight.app */;
+			productReference = PROD /* LocalAISight.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		40DE39CD2F65954400CCA80C /* Project object */ = {
+		PROJ /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2630;
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1600;
 				LastUpgradeCheck = 2630;
-				TargetAttributes = {
-					40DE39D42F65954400CCA80C = {
-						CreatedOnToolsVersion = 26.3;
-					};
-				};
 			};
-			buildConfigurationList = 40DE39D02F65954400CCA80C /* Build configuration list for PBXProject "LocalAISight" */;
+			buildConfigurationList = PROJCFG /* Build configuration list for PBXProject "LocalAISight" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = 40DE39CC2F65954400CCA80C;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
-			productRefGroup = 40DE39D62F65954400CCA80C /* Products */;
+			mainGroup = ROOT;
+			productRefGroup = PRODGRP /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				40DE39D42F65954400CCA80C /* LocalAISight */,
+				TGT /* LocalAISight */,
 			);
 		};
 /* End PBXProject section */
 
-/* Begin PBXResourcesBuildPhase section */
-		40DE39D32F65954400CCA80C /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXResourcesBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
-		40DE39D12F65954400CCA80C /* Sources */ = {
+		SRCPHASE /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B001 /* LocalAISightApp.swift in Sources */,
+				B002 /* Views/ContentView.swift in Sources */,
+				B003 /* MainViewModel.swift in Sources */,
+				B004 /* Models/Profile.swift in Sources */,
+				B005 /* Services/ProfilesService.swift in Sources */,
+				B006 /* Services/ProfilesStore.swift in Sources */,
+				B007 /* Services/OllamaClient.swift in Sources */,
+				B008 /* Services/ScreenCaptureService.swift in Sources */,
+				B009 /* Views/MarkdownView.swift in Sources */,
+				B010 /* Views/WindowPickerView.swift in Sources */,
+				B011 /* Views/ProfileEditorView.swift in Sources */,
+				B012 /* Views/ProfilesView.swift in Sources */,
+				B013 /* Views/SettingsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		40DE39DE2F65954500CCA80C /* Debug */ = {
+		DBG /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -148,6 +180,7 @@
 				CLANG_WARN_INFINITE_RECURSION = YES;
 				CLANG_WARN_INT_CONVERSION = YES;
 				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLE = YES;
 				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
 				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
@@ -159,6 +192,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = C3CSY8PS8B;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -179,17 +213,18 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
 		};
-		40DE39DF2F65954500CCA80C /* Release */ = {
+		REL /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -212,6 +247,7 @@
 				CLANG_WARN_INFINITE_RECURSION = YES;
 				CLANG_WARN_INT_CONVERSION = YES;
 				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLE = YES;
 				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
 				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
@@ -223,6 +259,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = C3CSY8PS8B;
 				ENABLE_NS_ASSERTIONS = NO;
@@ -237,100 +274,90 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MACOSX_DEPLOYMENT_TARGET = 26.2;
-				MTL_ENABLE_DEBUG_INFO = NO;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
 				MTL_FAST_MATH = YES;
 				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 			};
 			name = Release;
 		};
-		40DE39E12F65954500CCA80C /* Debug */ = {
+		TDBG /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LocalAISight/LocalAISight.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = C3CSY8PS8B;
+				DEAD_CODE_STRIPPING = YES;
 				ENABLE_APP_SANDBOX = YES;
-				ENABLE_HARDENED_RUNTIME = YES;
-				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 LocalAISight";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.mindinputtools.LocalAISight;
+				PRODUCT_BUNDLE_IDENTIFIER = se.localaisight.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				REGISTER_APP_GROUPS = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 			};
 			name = Debug;
 		};
-		40DE39E22F65954500CCA80C /* Release */ = {
+		TREL /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LocalAISight/LocalAISight.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = C3CSY8PS8B;
+				DEAD_CODE_STRIPPING = YES;
 				ENABLE_APP_SANDBOX = YES;
-				ENABLE_HARDENED_RUNTIME = YES;
-				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 LocalAISight";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.mindinputtools.LocalAISight;
+				PRODUCT_BUNDLE_IDENTIFIER = se.localaisight.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				REGISTER_APP_GROUPS = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		40DE39D02F65954400CCA80C /* Build configuration list for PBXProject "LocalAISight" */ = {
+		CFGLIST /* Build configuration list for PBXNativeTarget "LocalAISight" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				40DE39DE2F65954500CCA80C /* Debug */,
-				40DE39DF2F65954500CCA80C /* Release */,
+				TDBG /* Debug */,
+				TREL /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		40DE39E02F65954500CCA80C /* Build configuration list for PBXNativeTarget "LocalAISight" */ = {
+		PROJCFG /* Build configuration list for PBXProject "LocalAISight" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				40DE39E12F65954500CCA80C /* Debug */,
-				40DE39E22F65954500CCA80C /* Release */,
+				DBG /* Debug */,
+				REL /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 40DE39CD2F65954400CCA80C /* Project object */;
+	rootObject = PROJ /* Project object */;
 }

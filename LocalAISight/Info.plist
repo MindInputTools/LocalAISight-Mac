@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+
+	<!-- Required for ScreenCaptureKit — user will see this in the permission dialog -->
+	<key>NSScreenCaptureUsageDescription</key>
+	<string>LocalAISight behöver skärminspelningsbehörighet för att kunna fånga bilder av valda fönster och skicka dem till din lokala AI-modell för beskrivning.</string>
+
+	<!-- Required for outgoing network connections to Ollama -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<!-- Allow localhost (Ollama) without HTTPS -->
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+		<!-- Allow external Ollama server on the local network -->
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+</dict>
+</plist>
